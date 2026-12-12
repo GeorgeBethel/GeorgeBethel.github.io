@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>George Okoroafor | Personal Website</title>
+<meta name="description" content="George Okoroafor, robotics engineer. Projects in perception, navigation and control, with demo videos, research and news.">
+<script>
+(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')d.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <nav aria-label="Sections"><a href="#bio">Bio</a><a href="#research-summary">Research</a><a href="#projects">Projects</a><a href="#news">News</a><a href="#reports">Reports</a></nav>
+    <button type="button" class="toggle" id="theme-toggle">Dark mode</button>
+  </div>
+
+  <header class="hero" id="bio">
+    <div class="name">
+      <h1>George Okoroafor</h1>
+      <p>Robotics Engineer &middot; M.S. Student in Robotics, Mechatronics and Automation, Santa Clara University</p>
+    </div>
+    <hr class="rule">
+    <div class="bio-grid">
+      <div>
+        <div class="tabs" id="bio-tabs" role="tablist">
+          <button type="button" role="tab" id="tab-bio" aria-controls="pane-bio" aria-selected="true">Bio</button>
+          <button type="button" role="tab" id="tab-industry" aria-controls="pane-industry" aria-selected="false">Industry</button>
+          <button type="button" role="tab" id="tab-edu" aria-controls="pane-edu" aria-selected="false">Education</button>
+        </div>
+        <div class="pane" id="pane-bio" role="tabpanel" aria-labelledby="tab-bio">
+          <p class="avail">I am looking for robotics roles in perception, navigation and control.</p>
+          <p>I am a master's student in Robotics, Mechatronics and Automation at Santa Clara University, graduating in 2027. I work on perception, navigation and control for mobile robots and manipulators, and my research interests are motion control, robot motion planning, autonomous vehicles, computer vision and machine learning.</p>
+          <p>At Santa Clara University I am a Research Assistant, building a control systems platform that teaches control theory through hands-on experiments on real hardware. I am also a Teaching Assistant in the university Maker Lab.</p>
+        </div>
+        <div class="pane" id="pane-industry" role="tabpanel" aria-labelledby="tab-industry" hidden>
+          <p>I have worked as a robotics engineer in industry since 2019. At Earthwise Packaging (contract, July 2024 to March 2026) I developed ROS 2 packages for 3D SLAM and autonomous navigation. At Robonish Technologies (Senior Robotics Engineer, September 2024 to March 2025) I designed the hardware and software architecture and ran field tests to refine a navigation algorithm.</p>
+          <p>At Leon Legion I was Head of Path-planning (February 2024 to March 2025) and, before that, Senior Research and Development Engineer (April 2023 to February 2024), where I developed a C++ multi-camera library and ROS 2 driver for visual SLAM. I am also co-founder and CTO of Kognitive Robotics, a robotics startup in Lagos. In 2019 and 2020 I worked at Robotics &amp; Artificial Intelligence Nigeria, where I trained a custom detection model and taught robotics.</p>
+        </div>
+        <div class="pane" id="pane-edu" role="tabpanel" aria-labelledby="tab-edu" hidden>
+          <p><b>Master's in Robotics, Mechatronics and Automation</b>, Santa Clara University, 2027.</p>
+          <p><b>Bachelor's in Mechanical Engineering</b>, Federal University of Agriculture, Abeokuta.</p>
+          <p>Coursework: Robot Learning, Autonomous Vehicle Systems, Robotics (Manipulators and Control of Robot Arms, Hybrid Control), Mechatronics, Introduction to Control Systems, Soft Robotics, Haptics and Machine Learning.</p>
+        </div>
+      </div>
+      <aside class="profile">
+        <img class="photo" src="images/george.jpg" alt="Portrait of George Okoroafor" onerror="this.style.display='none'">
+        <div class="contact">
+          <b>Contact info</b>
+          <span>Santa Clara, California</span>
+          <span>georgebethel5@gmail.com</span>
+          <a href="https://www.linkedin.com/in/george-okoroafor">LinkedIn</a>
+          <a href="https://github.com/GeorgeBethel">GitHub</a>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section class="block" id="research-summary">
+      <h2 class="sub">Research</h2>
+      <hr class="rule">
+      <p class="lead">My work takes sensor data through to motion. It covers perception, navigation and control on small-scale robot cars, wheeled robots with lidar, and simulated robot arms. Select a topic to see a demo.</p>
+      <div data-carousel role="region" aria-roledescription="carousel" aria-label="Research demonstrations">
+        <div class="demo-topics" role="tablist" aria-label="Choose a research topic"></div>
+        <div class="demo-stage">
+        <figure class="slide" data-topic="Autonomous driving">
+          <div class="media" data-img="autonomous-vehicle.jpg"><img src="images/autonomous-vehicle.jpg" alt="Small-scale robot car"></div>
+          <figcaption><b>Perception to control on a small-scale robot car</b> &middot; <a href="https://github.com/GeorgeBethel/autonomous_vehicle/">Code</a><br>A modular vision-based driving system that uses YOLO segmentation and deep learning, with ROS 2 camera, lidar and gamepad drivers.</figcaption>
+        </figure>
+        <figure class="slide" data-topic="Perception" data-youtube="-25BSNrPZ1w">
+          <div class="media" data-img="yolov4.jpg"><img src="images/yolov4.jpg" alt="YOLOv4 detections on microcontroller boards"><button type="button" class="bigplay" aria-label="Play video: Custom microcontroller detection with YOLOv4"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></button></div>
+          <figcaption><b>Custom microcontroller detection with YOLOv4</b> &middot; <a href="https://youtu.be/-25BSNrPZ1w?si=mLIRtN63XQIpPAYH">Demo on YouTube</a><br>A detector trained on a hand-collected and hand-labeled dataset of ESP32 and Arduino Nano boards.</figcaption>
+        </figure>
+        <figure class="slide" data-topic="Navigation">
+          <div class="media" data-img="slam.jpg"><img src="images/slam.jpg" alt="2D map built by the robot"></div>
+          <figcaption><b>Mobile robot SLAM with lidar and wheel encoders</b> &middot; <a href="https://drive.google.com/file/d/1hKMTmRT9DJ7Wh5zdNIQBjpVUEHCkZCea/view?usp=sharing">Write-up</a><br>Gmapping on a Raspberry Pi 4 robot builds a 2D map of its environment.</figcaption>
+        </figure>
+        <figure class="slide" data-topic="Manipulation">
+          <div class="media" data-img="manipulator.jpg"><img src="images/manipulator.jpg" alt="Simulated robot arm in RViz"></div>
+          <figcaption><b>Robotic arm manipulation simulation</b> &middot; <a href="https://github.com/GeorgeBethel/openmanipulator_ws">Code</a><br>A 5-DOF arm in ROS with MoveIt, planning pick-and-place trajectories.</figcaption>
+        </figure>
+        </div>
+        <div class="demo-controls">
+          <span class="demo-position" aria-live="off"></span>
+          <button type="button" class="demo-prev" aria-label="Previous demonstration">&larr;</button>
+          <button type="button" class="demo-next" aria-label="Next demonstration">&rarr;</button>
+        </div>
+      </div>
+      <p class="more-link"><a href="#projects">All projects &rarr;</a></p>
+
+      <div class="item solo">
+        <div>
+          <h3><a href="https://www.icmla-conference.org/icmla25/">Confidence-Aware Shared Autonomy for Early Human Intent Prediction in Human-Robot Interaction</a></h3>
+          <p class="meta">2026 &middot; Submitted to the International Conference on Machine Learning and Applications (ICMLA) for review</p>
+          <p>A co-authored paper on a system that predicts which target a person intends to reach from partial motion. Once its confidence passes a threshold, control is handed to a learned motion primitive. On real robot data, accuracy was 70% at 10% of the trajectory and 87% at 30%.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="projects">
+      <h2 class="sub">Projects</h2>
+      <hr class="rule">
+      <p class="lead">Images and titles marked "Play video" open a demo.</p>
+      <article class="item">
+        <a class="thumb" href="https://github.com/GeorgeBethel/autonomous_vehicle/" aria-label="From Perception to Control: A Modular Vision-Based Autonomous Driving System Using YOLO Segmentation and Deep Learning on a Small-Scale Robot Car" data-img="autonomous-vehicle.jpg"><img src="images/autonomous-vehicle.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+        <div>
+          <h3><a href="https://github.com/GeorgeBethel/autonomous_vehicle/">From Perception to Control: A Modular Vision-Based Autonomous Driving System Using YOLO Segmentation and Deep Learning on a Small-Scale Robot Car</a></h3>
+          <p class="meta">November 2026 – December 2026</p>
+          <p>A modular vision-based autonomous driving system for a small-scale robot car, taking the vehicle from perception to control. It uses YOLO segmentation and deep learning, with ROS 2 packages for the camera, lidar and gamepad drivers.</p>
+          <ul class="chips"><li>ROS 2</li><li>YOLO</li><li>Deep learning</li><li>Python</li><li>OpenCV</li></ul>
+          <div class="more"><a href="https://github.com/GeorgeBethel/autonomous_vehicle/">Code</a></div>
+        </div>
+      </article>
+      <article class="item">
+        <a class="thumb" href="https://github.com/GeorgeBethel/controllib_v1" aria-label="Open-source Arduino library for control" data-img="controllib.jpg"><img src="images/controllib.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+        <div>
+          <h3><a href="https://github.com/GeorgeBethel/controllib_v1">Open-source Arduino library for control</a></h3>
+          <p class="meta">2023</p>
+          <p>An Arduino library that implements PID control. To use it, download the zip file and add it to the Arduino IDE as a library.</p>
+          <ul class="chips"><li>Arduino</li><li>Control</li><li>C++</li><li>Visual Studio Code</li></ul>
+          <div class="more"><a href="https://github.com/GeorgeBethel/controllib_v1">Code</a></div>
+        </div>
+      </article>
+      <article class="item">
+        <a class="thumb" href="https://github.com/GeorgeBethel/ros_vision" aria-label="Image processing package for ROS" data-img="ros-vision.jpg"><img src="images/ros-vision.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+        <div>
+          <h3><a href="https://github.com/GeorgeBethel/ros_vision">Image processing package for ROS</a></h3>
+          <p class="meta">2023</p>
+          <p>A package that makes detection easy with OpenCV through ROS. It does face detection and publishes the results on a ROS topic. A YAML file attaches the camera frame to any parent frame, and HSV values can be adjusted and saved on the fly. It works with ROS 1 Melodic and Noetic.</p>
+          <ul class="chips"><li>ROS 1</li><li>OpenCV</li><li>Python</li><li>Visual Studio Code</li></ul>
+          <div class="more"><a href="https://github.com/GeorgeBethel/ros_vision">Code</a></div>
+        </div>
+      </article>
+      <article class="item">
+        <a class="thumb" href="https://drive.google.com/file/d/1hKMTmRT9DJ7Wh5zdNIQBjpVUEHCkZCea/view?usp=sharing" aria-label="Mobile robot SLAM with ROS using RPLIDAR, Raspberry Pi 4 and wheel encoders" data-img="slam.jpg"><img src="images/slam.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+        <div>
+          <h3><a href="https://drive.google.com/file/d/1hKMTmRT9DJ7Wh5zdNIQBjpVUEHCkZCea/view?usp=sharing">Mobile robot SLAM with ROS using RPLIDAR, Raspberry Pi 4 and wheel encoders</a></h3>
+          <p class="meta">2023</p>
+          <p>SLAM on a real robot with a lidar, a Raspberry Pi 4 and wheel encoders. The Gmapping algorithm builds a 2D map of the robot's environment.</p>
+          <ul class="chips"><li>ROS</li><li>Gmapping</li><li>Raspberry Pi</li><li>Arduino</li><li>C++</li></ul>
+          <div class="more"><a href="https://drive.google.com/file/d/1hKMTmRT9DJ7Wh5zdNIQBjpVUEHCkZCea/view?usp=sharing">Write-up</a></div>
+        </div>
+      </article>
+      <article class="item">
+        <a class="thumb" href="https://github.com/GeorgeBethel/openmanipulator_ws" aria-label="Robotic arm manipulation simulation" data-img="manipulator.jpg"><img src="images/manipulator.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+        <div>
+          <h3><a href="https://github.com/GeorgeBethel/openmanipulator_ws">Robotic arm manipulation simulation</a></h3>
+          <p class="meta">2022</p>
+          <p>A simulated 5-DOF robot arm in ROS with MoveIt, used to develop and test manipulator motion planning and pick-and-place trajectories.</p>
+          <ul class="chips"><li>ROS 1</li><li>Python</li><li>MoveIt</li><li>RViz</li></ul>
+          <div class="more"><a href="https://github.com/GeorgeBethel/openmanipulator_ws">Code</a></div>
+        </div>
+      </article>
+      <article class="item">
+        <a class="thumb" href="https://github.com/GeorgeBethel" aria-label="Turnkey mobile robot for robotics education and research" data-img="turnkey-robot.jpg"><img src="images/turnkey-robot.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+        <div>
+          <h3><a href="https://github.com/GeorgeBethel">Turnkey mobile robot for robotics education and research</a></h3>
+          <p class="meta">2021</p>
+          <p>A robot designed for researchers and beginners who want to move from basic to advanced robotics on one platform.</p>
+          <ul class="chips"><li>Arduino</li><li>Motor control</li><li>Encoders</li><li>C++</li><li>Raspberry Pi</li></ul>
+          <div class="more"><a href="https://github.com/GeorgeBethel">GitHub profile</a></div>
+        </div>
+      </article>
+      <article class="item">
+        <a class="thumb" href="https://github.com/GeorgeBethel/IoT" aria-label="Water level monitoring and control" data-img="water-level.jpg"><img src="images/water-level.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+        <div>
+          <h3><a href="https://github.com/GeorgeBethel/IoT">Water level monitoring and control</a></h3>
+          <p class="meta">2020</p>
+          <p>A water level monitoring and control system built on an ESP32, with a mobile app for visualization.</p>
+          <ul class="chips"><li>ESP32</li><li>Arduino</li><li>C++</li></ul>
+          <div class="more"><a href="https://github.com/GeorgeBethel/IoT">Code</a></div>
+        </div>
+      </article>
+      <article class="item has-video" data-youtube="-25BSNrPZ1w">
+        <a class="thumb" href="https://youtu.be/-25BSNrPZ1w?si=mLIRtN63XQIpPAYH" aria-label="Play video: Custom microcontroller detection with YOLOv4" data-img="yolov4.jpg"><img src="images/yolov4.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+        <div>
+          <h3><a href="https://youtu.be/-25BSNrPZ1w?si=mLIRtN63XQIpPAYH">Custom microcontroller detection with YOLOv4</a></h3>
+          <p class="meta">2020</p>
+          <p>A custom object detection model based on YOLOv4, trained on a dataset of microcontrollers such as the ESP32 and Arduino Nano. I gathered and labeled the images by hand and trained the model with YOLOv4 on Darknet.</p>
+          <ul class="chips"><li>LabelImg</li><li>Python</li><li>OpenCV</li><li>Darknet</li></ul>
+          <div class="more"><a href="https://github.com/GeorgeBethel">GitHub profile</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="block" id="news">
+      <h2 class="sub">News</h2>
+      <hr class="rule">
+      <div class="news-group">
+        <h3>Dec 2026</h3>
+        <ul>
+            <li class="news-item"><span class="tag">Project</span><p>I finished a modular vision-based autonomous driving system for a small-scale robot car, using YOLO segmentation and deep learning. Code: <a href="https://github.com/GeorgeBethel/autonomous_vehicle/">GitHub</a>.</p></li>
+        </ul>
+      </div>
+      <div class="news-group">
+        <h3>2026</h3>
+        <ul>
+            <li class="news-item"><span class="tag">Paper</span><p>Our paper on confidence-aware shared autonomy for early human intent prediction was submitted to ICMLA for review.</p></li>
+            <li class="news-item"><span class="tag">Milestone</span><p>I started as a Research Assistant at Santa Clara University, building a control systems platform for teaching control theory.</p></li>
+        </ul>
+      </div>
+      <div class="news-group">
+        <h3>Jan 2026</h3>
+        <ul>
+            <li class="news-item"><span class="tag">Milestone</span><p>I started as a Teaching Assistant in the Santa Clara University Maker Lab.</p></li>
+        </ul>
+      </div>
+      <details class="older">
+        <summary>Older news</summary>
+        <div class="news-group">
+          <h3>2023</h3>
+          <ul>
+            <li class="news-item"><span class="tag">Software</span><p>I released an open-source Arduino library for PID control: <a href="https://github.com/GeorgeBethel/controllib_v1">controllib_v1</a>.</p></li>
+            <li class="news-item"><span class="tag">Software</span><p>I published a ROS image processing package built on OpenCV: <a href="https://github.com/GeorgeBethel/ros_vision">ros_vision</a>.</p></li>
+          </ul>
+        </div>
+      </details>
+    </section>
+
+    <section class="block" id="reports">
+      <h2 class="sub">Reports</h2>
+      <hr class="rule">
+      <p class="lead">Technical reports.</p>
+      <!-- Example entry. Put the PDF in the reports/ folder:
+      <div class="item solo"><div>
+        <h3><a href="reports/my-report.pdf">Report title</a></h3>
+        <p class="meta">Course or project, 2026</p>
+        <p>One or two sentences on what the report covers.</p>
+      </div></div>
+      -->
+    </section>
+  </main>
+
+  <footer>&copy; 2026 George Okoroafor</footer>
+</div>
+
+<dialog id="player" aria-labelledby="player-title">
+  <div class="pbar"><strong id="player-title"></strong><button type="button" id="player-close">Close</button></div>
+  <div id="stage"></div>
+</dialog>
+<script src="main.js"></script>
+</body>
+</html>
