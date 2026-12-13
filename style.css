@@ -10,7 +10,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.65;transition:background-color .3s,color .3s}
-a{color:var(--link);text-decoration:none}
+a{color:var(--link)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent-text);outline-offset:3px}
 .wrap{max-width:980px;margin:0 auto;padding:0 20px}
 h2.sub{font-size:26px;margin:0;line-height:1.2}
@@ -125,7 +125,7 @@ dialog#player::backdrop{background:rgba(0,0,0,.72)}
 ul.bul{margin:0 0 10px;padding-left:20px}
 ul.bul li{margin:3px 0}
 ul.bul li::marker{color:var(--accent)}
-.watch{font:inherit;font-size:15px;background:transparent;color:var(--link);border:0;padding:0;cursor:pointer;text-decoration:none}
+.watch{font:inherit;font-size:15px;background:transparent;color:var(--link);border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:4px}
 .watch:hover{color:var(--accent-text)}
 
 /* collapsible old projects */
