@@ -227,14 +227,13 @@
     <section class="block" id="experience">
       <h2 class="sub">Work experience</h2>
       <hr class="rule">
-      <!-- To add a video to a job (plays in a pop-up on this page), change its first line to:
-           <article class="item exp has-video" data-youtube="YOUR_VIDEO_ID">
-           and add this line at the end of its <div>, after the tags:
-           <div class="more"><button type="button" class="watch">Play video</button></div>
-           To show a picture beside the job instead of text only, remove "no-thumb" from the first line and add this as the first thing inside the <article>:
-           <a class="thumb" href="#" data-img="my-picture.jpg"><img src="images/my-picture.jpg" alt="" loading="lazy"></a>
-      -->
-      <article class="item exp no-thumb">
+      <!-- Each job has a picture frame and a place for a video.
+           Picture: add images/exp-<name>.jpg to your images folder (the name is shown on the gray box).
+           Video: add data-youtube="YOUR_VIDEO_ID" (YouTube) or data-video="videos/your-file.mp4" (file in the repo) to that job's first line, for example:
+           <article class="item exp" data-youtube="YOUR_VIDEO_ID">
+           The Play video badge and link then appear and the video opens in a pop-up on this page. Jobs without a video show only the picture. -->
+      <article class="item exp">
+        <div class="thumb" data-img="exp-research-assistant.jpg"><img src="images/exp-research-assistant.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></div>
         <div>
           <h3>Research Assistant</h3>
           <p class="meta">Santa Clara University, Santa Clara, CA &middot; 2026 – Present</p>
@@ -245,9 +244,11 @@
             <li>Write technical documentation and user guides that support ongoing coursework and research.</li>
           </ul>
           <ul class="chips"><li>Control systems</li><li>ROS</li><li>C++</li><li>Python</li><li>System identification</li><li>MQTT</li></ul>
+          <div class="more"><button type="button" class="watch">Play video</button></div>
         </div>
       </article>
-      <article class="item exp no-thumb">
+      <article class="item exp">
+        <div class="thumb" data-img="exp-teaching-assistant.jpg"><img src="images/exp-teaching-assistant.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></div>
         <div>
           <h3>Teaching Assistant</h3>
           <p class="meta">Santa Clara University Maker Lab, Santa Clara, CA &middot; January 2026 – Present</p>
@@ -258,9 +259,11 @@
             <li>Enforce lab safety protocols and equipment maintenance procedures.</li>
           </ul>
           <ul class="chips"><li>Robotics</li><li>Electronics</li><li>3D printing</li><li>Prototyping</li></ul>
+          <div class="more"><button type="button" class="watch">Play video</button></div>
         </div>
       </article>
-      <article class="item exp no-thumb">
+      <article class="item exp">
+        <div class="thumb" data-img="exp-earthwise.jpg"><img src="images/exp-earthwise.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></div>
         <div>
           <h3>Robotics Engineer (Contract)</h3>
           <p class="meta">Earthwise Packaging, Tustin, CA &middot; July 2024 – March 2026</p>
@@ -270,9 +273,11 @@
             <li>Integrated and tested sensors, motors and controllers.</li>
           </ul>
           <ul class="chips"><li>ROS 2</li><li>FAST-LIO SLAM</li><li>Lidar odometry</li><li>Nav2</li><li>CMake</li><li>C++</li><li>Motion control</li></ul>
+          <div class="more"><button type="button" class="watch">Play video</button></div>
         </div>
       </article>
-      <article class="item exp no-thumb">
+      <article class="item exp">
+        <div class="thumb" data-img="exp-robonish.jpg"><img src="images/exp-robonish.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></div>
         <div>
           <h3>Senior Robotics Engineer</h3>
           <p class="meta">Robonish Technologies, Lagos, Nigeria &middot; September 2024 – March 2025</p>
@@ -284,9 +289,11 @@
             <li>Ran field tests to collect data and refine the navigation algorithm.</li>
           </ul>
           <ul class="chips"><li>ROS 2</li><li>FAST-LIO SLAM</li><li>Lidar odometry</li><li>Nav2</li><li>CMake</li><li>C++</li><li>GPS</li><li>Motion control</li></ul>
+          <div class="more"><button type="button" class="watch">Play video</button></div>
         </div>
       </article>
-      <article class="item exp no-thumb">
+      <article class="item exp">
+        <div class="thumb" data-img="exp-leon-path-planning.jpg"><img src="images/exp-leon-path-planning.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></div>
         <div>
           <h3>Head of Path-planning</h3>
           <p class="meta">Leon Legion, Ho Chi Minh City, Vietnam &middot; February 2024 – March 2025</p>
@@ -298,9 +305,11 @@
             <li>Developed the software architecture for the firmware and robot software.</li>
           </ul>
           <ul class="chips"><li>ROS 2</li><li>NVIDIA</li><li>cuRobo</li><li>colcon</li><li>CMake</li><li>C++</li></ul>
+          <div class="more"><button type="button" class="watch">Play video</button></div>
         </div>
       </article>
-      <article class="item exp no-thumb">
+      <article class="item exp">
+        <div class="thumb" data-img="exp-leon-research.jpg"><img src="images/exp-leon-research.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></div>
         <div>
           <h3>Senior Research and Development Engineer</h3>
           <p class="meta">Leon Legion, Ho Chi Minh City, Vietnam &middot; April 2023 – February 2024</p>
@@ -310,9 +319,11 @@
             <li>Worked with the hardware, software and control teams to turn research outcomes into products.</li>
           </ul>
           <ul class="chips"><li>GStreamer</li><li>ROS 2</li><li>CMake</li><li>OpenCV</li><li>C++</li><li>Data structures</li></ul>
+          <div class="more"><button type="button" class="watch">Play video</button></div>
         </div>
       </article>
-      <article class="item exp no-thumb">
+      <article class="item exp">
+        <div class="thumb" data-img="exp-kognitive.jpg"><img src="images/exp-kognitive.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></div>
         <div>
           <h3>Co-founder and CTO</h3>
           <p class="meta">Kognitive Robotics, Lagos, Nigeria &middot; March 2021 – Present</p>
@@ -323,9 +334,11 @@
             <li>Design robots and perform stress analysis.</li>
           </ul>
           <ul class="chips"><li>Gazebo</li><li>C++</li><li>SolidWorks</li></ul>
+          <div class="more"><button type="button" class="watch">Play video</button></div>
         </div>
       </article>
-      <article class="item exp no-thumb">
+      <article class="item exp">
+        <div class="thumb" data-img="exp-rain.jpg"><img src="images/exp-rain.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></div>
         <div>
           <h3>Teaching Assistant and Robotics Research Engineer</h3>
           <p class="meta">Robotics &amp; Artificial Intelligence Nigeria, Oyo, Nigeria &middot; June 2019 – February 2020</p>
@@ -336,6 +349,7 @@
             <li>Wrote exam questions and supervised intern and trainee IoT and robotics projects.</li>
           </ul>
           <ul class="chips"><li>Gazebo</li><li>C++</li><li>SolidWorks</li><li>Raspberry Pi</li><li>Neural networks</li><li>Computer vision</li></ul>
+          <div class="more"><button type="button" class="watch">Play video</button></div>
         </div>
       </article>
     </section>

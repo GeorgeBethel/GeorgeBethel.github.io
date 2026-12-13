@@ -133,3 +133,5 @@ ul.bul li::marker{color:var(--accent)}
 details.old-projects{margin-top:18px;border-top:1px solid var(--rule)}
 details.old-projects>summary{cursor:pointer;padding:14px 0;color:var(--link);font-size:18px}
 details.old-projects[open]>summary{margin-bottom:2px}
+
+.exp:not(.has-video) .watch{display:none}

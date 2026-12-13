@@ -121,6 +121,10 @@
     }
     if (typeof dlg.showModal === 'function') dlg.showModal();
   }
+  // Any item that has a video ID or file gets the video behaviour automatically.
+  document.querySelectorAll('.item').forEach(function (item) {
+    if (item.getAttribute('data-youtube') || item.getAttribute('data-video')) item.classList.add('has-video');
+  });
   document.querySelectorAll('.item.has-video').forEach(function (item) {
     item.querySelectorAll('.thumb, h3 a, .watch').forEach(function (el) {
       el.addEventListener('click', function (e) { e.preventDefault(); openPlayer(item); });
