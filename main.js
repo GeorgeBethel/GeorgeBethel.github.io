@@ -97,7 +97,8 @@
   var stage = document.getElementById('stage');
   var label = document.getElementById('player-title');
   function openPlayer(item) {
-    var title = item.querySelector('h3 a').textContent;
+    var tEl = item.querySelector('h3 a') || item.querySelector('h3');
+    var title = tEl.textContent;
     var yt = item.getAttribute('data-youtube');
     var file = item.getAttribute('data-video');
     var poster = item.querySelector('.thumb img');
@@ -121,7 +122,7 @@
     if (typeof dlg.showModal === 'function') dlg.showModal();
   }
   document.querySelectorAll('.item.has-video').forEach(function (item) {
-    item.querySelectorAll('.thumb, h3 a').forEach(function (el) {
+    item.querySelectorAll('.thumb, h3 a, .watch').forEach(function (el) {
       el.addEventListener('click', function (e) { e.preventDefault(); openPlayer(item); });
     });
   });

@@ -13,7 +13,7 @@
 <body>
 <div class="wrap">
   <div class="bar">
-    <nav aria-label="Sections"><a href="#bio">Bio</a><a href="#research-summary">Research</a><a href="#projects">Projects</a><a href="#news">News</a><a href="#reports">Reports</a></nav>
+    <nav aria-label="Sections"><a href="#bio">Bio</a><a href="#research-summary">Research</a><a href="#projects">Projects</a><a href="#experience">Work experience</a><a href="#news">News</a><a href="#reports">Reports</a></nav>
     <button type="button" class="toggle" id="theme-toggle">Dark mode</button>
   </div>
 
@@ -188,34 +188,154 @@
         </div>
       </article>
 
-      <article class="item">
-        <a class="thumb" href="https://github.com/GeorgeBethel" aria-label="Turnkey mobile robot for robotics education and research" data-img="turnkey-robot.jpg"><img src="images/turnkey-robot.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+      <!-- Old projects: cut a whole <article> ... </article> block from above and paste it inside this section to move it here. -->
+      <details class="old-projects">
+        <summary>Old projects</summary>
+        <article class="item">
+          <a class="thumb" href="https://github.com/GeorgeBethel" aria-label="Turnkey mobile robot for robotics education and research" data-img="turnkey-robot.jpg"><img src="images/turnkey-robot.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+          <div>
+            <h3><a href="https://github.com/GeorgeBethel">Turnkey mobile robot for robotics education and research</a></h3>
+            <p class="meta">2021</p>
+            <p>A robot designed for researchers and beginners who want to move from basic to advanced robotics on one platform.</p>
+            <ul class="chips"><li>Arduino</li><li>Motor control</li><li>Encoders</li><li>C++</li><li>Raspberry Pi</li></ul>
+            <div class="more"><a href="https://github.com/GeorgeBethel">GitHub profile</a></div>
+          </div>
+        </article>
+        <article class="item">
+          <a class="thumb" href="https://github.com/GeorgeBethel/IoT" aria-label="Water level monitoring and control" data-img="water-level.jpg"><img src="images/water-level.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+          <div>
+            <h3><a href="https://github.com/GeorgeBethel/IoT">Water level monitoring and control</a></h3>
+            <p class="meta">2020</p>
+            <p>A water level monitoring and control system built on an ESP32, with a mobile app for visualization.</p>
+            <ul class="chips"><li>ESP32</li><li>Arduino</li><li>C++</li></ul>
+            <div class="more"><a href="https://github.com/GeorgeBethel/IoT">Code</a></div>
+          </div>
+        </article>
+        <article class="item has-video" data-youtube="-25BSNrPZ1w">
+          <a class="thumb" href="https://youtu.be/-25BSNrPZ1w?si=mLIRtN63XQIpPAYH" aria-label="Play video: Custom microcontroller detection with YOLOv4" data-img="yolov4.jpg"><img src="images/yolov4.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+          <div>
+            <h3><a href="https://youtu.be/-25BSNrPZ1w?si=mLIRtN63XQIpPAYH">Custom microcontroller detection with YOLOv4</a></h3>
+            <p class="meta">2020</p>
+            <p>A custom object detection model based on YOLOv4, trained on a dataset of microcontrollers such as the ESP32 and Arduino Nano. I gathered and labeled the images by hand and trained the model with YOLOv4 on Darknet.</p>
+            <ul class="chips"><li>LabelImg</li><li>Python</li><li>OpenCV</li><li>Darknet</li></ul>
+            <div class="more"><a href="https://github.com/GeorgeBethel">GitHub profile</a></div>
+          </div>
+        </article>
+      </details>
+    </section>
+
+    <section class="block" id="experience">
+      <h2 class="sub">Work experience</h2>
+      <hr class="rule">
+      <!-- To add a video to a job (plays in a pop-up on this page), change its first line to:
+           <article class="item exp has-video" data-youtube="YOUR_VIDEO_ID">
+           and add this line at the end of its <div>, after the tags:
+           <div class="more"><button type="button" class="watch">Play video</button></div>
+           To show a picture beside the job instead of text only, remove "no-thumb" from the first line and add this as the first thing inside the <article>:
+           <a class="thumb" href="#" data-img="my-picture.jpg"><img src="images/my-picture.jpg" alt="" loading="lazy"></a>
+      -->
+      <article class="item exp no-thumb">
         <div>
-          <h3><a href="https://github.com/GeorgeBethel">Turnkey mobile robot for robotics education and research</a></h3>
-          <p class="meta">2021</p>
-          <p>A robot designed for researchers and beginners who want to move from basic to advanced robotics on one platform.</p>
-          <ul class="chips"><li>Arduino</li><li>Motor control</li><li>Encoders</li><li>C++</li><li>Raspberry Pi</li></ul>
-          <div class="more"><a href="https://github.com/GeorgeBethel">GitHub profile</a></div>
+          <h3>Research Assistant</h3>
+          <p class="meta">Santa Clara University, Santa Clara, CA &middot; 2026 – Present</p>
+          <ul class="bul">
+            <li>Designed and built a control systems platform used to teach control theory through hands-on experiments on real hardware.</li>
+            <li>Implement and validate classical and modern control algorithms on the platform's hardware and software stack.</li>
+            <li>Work with faculty to turn control theory concepts into lab exercises and demonstrations.</li>
+            <li>Write technical documentation and user guides that support ongoing coursework and research.</li>
+          </ul>
+          <ul class="chips"><li>Control systems</li><li>ROS</li><li>C++</li><li>Python</li><li>System identification</li><li>MQTT</li></ul>
         </div>
       </article>
-      <article class="item">
-        <a class="thumb" href="https://github.com/GeorgeBethel/IoT" aria-label="Water level monitoring and control" data-img="water-level.jpg"><img src="images/water-level.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+      <article class="item exp no-thumb">
         <div>
-          <h3><a href="https://github.com/GeorgeBethel/IoT">Water level monitoring and control</a></h3>
-          <p class="meta">2020</p>
-          <p>A water level monitoring and control system built on an ESP32, with a mobile app for visualization.</p>
-          <ul class="chips"><li>ESP32</li><li>Arduino</li><li>C++</li></ul>
-          <div class="more"><a href="https://github.com/GeorgeBethel/IoT">Code</a></div>
+          <h3>Teaching Assistant</h3>
+          <p class="meta">Santa Clara University Maker Lab, Santa Clara, CA &middot; January 2026 – Present</p>
+          <ul class="bul">
+            <li>Assist students with robotics, electronics and fabrication projects.</li>
+            <li>Train students on lab tools and equipment, including 3D printers, laser cutters and prototyping hardware.</li>
+            <li>Guide students through debugging and design decisions on robotics and mechatronics projects.</li>
+            <li>Enforce lab safety protocols and equipment maintenance procedures.</li>
+          </ul>
+          <ul class="chips"><li>Robotics</li><li>Electronics</li><li>3D printing</li><li>Prototyping</li></ul>
         </div>
       </article>
-      <article class="item has-video" data-youtube="-25BSNrPZ1w">
-        <a class="thumb" href="https://youtu.be/-25BSNrPZ1w?si=mLIRtN63XQIpPAYH" aria-label="Play video: Custom microcontroller detection with YOLOv4" data-img="yolov4.jpg"><img src="images/yolov4.jpg" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>Play video</span></a>
+      <article class="item exp no-thumb">
         <div>
-          <h3><a href="https://youtu.be/-25BSNrPZ1w?si=mLIRtN63XQIpPAYH">Custom microcontroller detection with YOLOv4</a></h3>
-          <p class="meta">2020</p>
-          <p>A custom object detection model based on YOLOv4, trained on a dataset of microcontrollers such as the ESP32 and Arduino Nano. I gathered and labeled the images by hand and trained the model with YOLOv4 on Darknet.</p>
-          <ul class="chips"><li>LabelImg</li><li>Python</li><li>OpenCV</li><li>Darknet</li></ul>
-          <div class="more"><a href="https://github.com/GeorgeBethel">GitHub profile</a></div>
+          <h3>Robotics Engineer (Contract)</h3>
+          <p class="meta">Earthwise Packaging, Tustin, CA &middot; July 2024 – March 2026</p>
+          <ul class="bul">
+            <li>Set up a robot simulation workspace in ROS 2 and Gazebo with the onsite team.</li>
+            <li>Developed ROS 2 software packages for 3D SLAM and autonomous navigation.</li>
+            <li>Integrated and tested sensors, motors and controllers.</li>
+          </ul>
+          <ul class="chips"><li>ROS 2</li><li>FAST-LIO SLAM</li><li>Lidar odometry</li><li>Nav2</li><li>CMake</li><li>C++</li><li>Motion control</li></ul>
+        </div>
+      </article>
+      <article class="item exp no-thumb">
+        <div>
+          <h3>Senior Robotics Engineer</h3>
+          <p class="meta">Robonish Technologies, Lagos, Nigeria &middot; September 2024 – March 2025</p>
+          <ul class="bul">
+            <li>Selected the hardware for the robot: sensors, motors and compute board.</li>
+            <li>Created the hardware and embedded systems architecture and the end-to-end robot software architecture.</li>
+            <li>Developed ROS 2 packages for 3D SLAM and autonomous navigation.</li>
+            <li>Integrated and tested sensors, motors and controllers.</li>
+            <li>Ran field tests to collect data and refine the navigation algorithm.</li>
+          </ul>
+          <ul class="chips"><li>ROS 2</li><li>FAST-LIO SLAM</li><li>Lidar odometry</li><li>Nav2</li><li>CMake</li><li>C++</li><li>GPS</li><li>Motion control</li></ul>
+        </div>
+      </article>
+      <article class="item exp no-thumb">
+        <div>
+          <h3>Head of Path-planning</h3>
+          <p class="meta">Leon Legion, Ho Chi Minh City, Vietnam &middot; February 2024 – March 2025</p>
+          <ul class="bul">
+            <li>Integrated and tested depth cameras, 3D lidars and IMUs.</li>
+            <li>Built simulation environments for a mobile robot and a robot arm in Gazebo and NVIDIA Isaac Sim, using the Isaac ROS 2 bridge and the cuRobo motion planner.</li>
+            <li>Led a team of robotics engineers building a multi-functional toilet cleaning robot.</li>
+            <li>Set up and coordinated a training program on robot software development for company interns.</li>
+            <li>Developed the software architecture for the firmware and robot software.</li>
+          </ul>
+          <ul class="chips"><li>ROS 2</li><li>NVIDIA</li><li>cuRobo</li><li>colcon</li><li>CMake</li><li>C++</li></ul>
+        </div>
+      </article>
+      <article class="item exp no-thumb">
+        <div>
+          <h3>Senior Research and Development Engineer</h3>
+          <p class="meta">Leon Legion, Ho Chi Minh City, Vietnam &middot; April 2023 – February 2024</p>
+          <ul class="bul">
+            <li>Developed a C++ multi-camera library and ROS 2 driver for a multi-monocular ORB-SLAM3 application.</li>
+            <li>Integrated hardware into ROS 2 applications.</li>
+            <li>Worked with the hardware, software and control teams to turn research outcomes into products.</li>
+          </ul>
+          <ul class="chips"><li>GStreamer</li><li>ROS 2</li><li>CMake</li><li>OpenCV</li><li>C++</li><li>Data structures</li></ul>
+        </div>
+      </article>
+      <article class="item exp no-thumb">
+        <div>
+          <h3>Co-founder and CTO</h3>
+          <p class="meta">Kognitive Robotics, Lagos, Nigeria &middot; March 2021 – Present</p>
+          <ul class="bul">
+            <li>Developed a C++ library, based on the decorator design pattern, that computes a robot's odometric state (position and velocity) from wheel encoders.</li>
+            <li>Simulate robot behavior with sensors before deploying to hardware, and create the ROS packages, URDF and sensor and drive plugins this needs.</li>
+            <li>Deploy code to hardware and optimize its performance, and write the software documentation.</li>
+            <li>Design robots and perform stress analysis.</li>
+          </ul>
+          <ul class="chips"><li>Gazebo</li><li>C++</li><li>SolidWorks</li></ul>
+        </div>
+      </article>
+      <article class="item exp no-thumb">
+        <div>
+          <h3>Teaching Assistant and Robotics Research Engineer</h3>
+          <p class="meta">Robotics &amp; Artificial Intelligence Nigeria, Oyo, Nigeria &middot; June 2019 – February 2020</p>
+          <ul class="bul">
+            <li>Trained a custom deep-learning model to detect Raspberry Pi boards and microcontrollers (Arduino Nano and ESP32).</li>
+            <li>Taught product and mechanical design in SolidWorks, robot arm kinematics, Raspberry Pi for robotics, and ROS (publisher-subscriber, URDF, differential drive simulation, plugins, SLAM and autonomous navigation).</li>
+            <li>Taught computer vision, from neural network basics to OpenCV.</li>
+            <li>Wrote exam questions and supervised intern and trainee IoT and robotics projects.</li>
+          </ul>
+          <ul class="chips"><li>Gazebo</li><li>C++</li><li>SolidWorks</li><li>Raspberry Pi</li><li>Neural networks</li><li>Computer vision</li></ul>
         </div>
       </article>
     </section>
